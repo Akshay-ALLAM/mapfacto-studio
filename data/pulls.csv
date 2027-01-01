@@ -1137,3 +1137,7 @@ pulled_at,platform,ok,message
 2027-01-01T01:33:17+00:00,Instagram,0,"HTTP 401: {""error"":{""message"":""Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed t"
 2027-01-01T01:33:17+00:00,Facebook,0,"HTTP 401: {""error"":{""message"":""Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed t"
 2027-01-01T01:33:17+00:00,TikTok,1,28 videos
+2027-01-01T09:33:17+00:00,YouTube,1,54 videos
+2027-01-01T09:33:17+00:00,Instagram,0,"HTTP 401: {""error"":{""message"":""Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed t"
+2027-01-01T09:33:17+00:00,Facebook,0,"HTTP 401: {""error"":{""message"":""Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed t"
+2027-01-01T09:33:17+00:00,TikTok,1,28 videos
